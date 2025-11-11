@@ -1,0 +1,158 @@
+body {
+  margin: 0; /*impede de ficar com margem*/
+  font-family: "Inter", sans-serif; /* fontes */
+  background: #fd8ee5; /*cor do fundo*/
+}
+
+/* HEADER */
+header {
+  padding: 10px 20px; /*mantém os itens centralizados e longe das bordas*/
+  display: flex; /*fica em um design flexivel*/
+  justify-content: space-between; /*adiciona um espaço entre os itens do header*/
+  background-color: #b97ae0; /*cor do header*/
+  border-radius: 0 0 30px 30px; /* arredonda os cantos inferiores */
+}
+
+.logo {
+  display: flex; /*design flexível*/
+}
+
+nav {
+  display: flex; /*deixa os itens verticalizados*/
+  align-items: center;
+  gap: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+}
+
+.entrar {
+  background: #32efaa;
+  color: #ffffff;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+/* BANNER */
+.banner {
+  background: #f5e1ff;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.slides {
+  display: flex;
+  overflow: hidden;
+  justify-content: center;
+}
+
+.slide {
+  display: none;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+  max-width: 700px;
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.slide.ativo {
+  display: flex;
+}
+
+.slide img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+}
+
+.texto {
+  text-align: left;
+}
+
+.texto h2 {
+  color: #222;
+  font-size: 22px;
+}
+
+.texto p {
+  color: #444;
+}
+
+.texto button {
+  background: #d24aff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+/* Indicadores */
+.indicadores {
+  margin-top: 15px;
+}
+
+.indicadores span {
+  width: 10px;
+  height: 10px;
+  display: inline-block;
+  background: #ccc;
+  border-radius: 50%;
+  margin: 0 5px;
+}
+
+.indicadores .ativo {
+  background: #d24aff;
+}
+
+/* TELA DE ADOÇÃO */
+main.adocao {
+  display: flex;
+  padding: 30px;
+}
+
+.filtros {
+  width: 200px;
+  background: #f8e6ff;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.feed {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding-left: 30px;
+}
+
+.pet-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 15px;
+}
+
+.pet-card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.pet-card button {
+  background: #d24aff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+}
